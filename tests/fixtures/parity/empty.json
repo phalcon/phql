@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "empty": {"source":"","parse":{"outcome":"value","value":null},"parseNoLiterals":{"outcome":"value","value":null}},
         "space": {"source":" ","parse":{"outcome":"value","value":null},"parseNoLiterals":{"outcome":"value","value":null}},

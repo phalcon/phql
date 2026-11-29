@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "single AGAINST": {"source":"SELECT a AGAINST b FROM r","parse":{"outcome":"value","value":{"type":309,"select":{"columns":[{"type":354,"column":{"type":276,"left":{"type":355,"name":"a"},"right":{"type":355,"name":"b"}}}],"tables":{"qualifiedName":{"type":355,"name":"r"}}}}},"parseNoLiterals":{"outcome":"value","value":{"type":309,"select":{"columns":[{"type":354,"column":{"type":276,"left":{"type":355,"name":"a"},"right":{"type":355,"name":"b"}}}],"tables":{"qualifiedName":{"type":355,"name":"r"}}}}}},
         "single BETWEEN": {"source":"SELECT a BETWEEN b FROM r","parse":{"outcome":"value","value":{"type":309,"select":{"columns":[{"type":354,"column":{"type":331,"left":{"type":355,"name":"a"},"right":{"type":355,"name":"b"}}}],"tables":{"qualifiedName":{"type":355,"name":"r"}}}}},"parseNoLiterals":{"outcome":"value","value":{"type":309,"select":{"columns":[{"type":354,"column":{"type":331,"left":{"type":355,"name":"a"},"right":{"type":355,"name":"b"}}}],"tables":{"qualifiedName":{"type":355,"name":"r"}}}}}},

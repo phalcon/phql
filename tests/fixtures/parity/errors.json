@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "syntax first token": {"source":"FROM r","parse":{"outcome":"throw","value":"Syntax error, unexpected token FROM, near to ' r', when parsing: FROM r (6)","exception":"Phalcon\\Mvc\\Model\\Exception"},"parseNoLiterals":{"outcome":"throw","value":"Syntax error, unexpected token FROM, near to ' r', when parsing: FROM r (6)","exception":"Phalcon\\Mvc\\Model\\Exception"}},
         "syntax first token value": {"source":"r FROM r","parse":{"outcome":"throw","value":"Syntax error, unexpected token IDENTIFIER(r), near to ' FROM r', when parsing: r FROM r (8)","exception":"Phalcon\\Mvc\\Model\\Exception"},"parseNoLiterals":{"outcome":"throw","value":"Syntax error, unexpected token IDENTIFIER(r), near to ' FROM r', when parsing: r FROM r (8)","exception":"Phalcon\\Mvc\\Model\\Exception"}},
